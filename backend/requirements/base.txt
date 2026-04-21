@@ -1,0 +1,25 @@
+# Core
+Django==6.0.4
+djangorestframework==3.17.1
+django-cors-headers==4.7.0
+django-filter==25.1
+djangorestframework-simplejwt==5.5.0
+drf-spectacular==0.29.0
+
+# Database
+psycopg2-binary==2.9.11
+
+# Storage & Media
+Pillow==12.0.0
+django-storages==1.14.6
+boto3==1.38.0
+
+# Caching & Async
+celery==5.5.1
+redis==6.1.0
+
+# Config
+django-environ==0.12.0
+
+# Server
+gunicorn==23.0.0

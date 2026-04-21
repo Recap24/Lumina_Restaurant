@@ -1,0 +1,104 @@
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  padding: var(--space-12) var(--space-6);
+  background-color: var(--color-neutral-900);
+  border-radius: var(--radius-2xl);
+  color: var(--surface-primary);
+  box-shadow: var(--shadow-2xl);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: var(--font-bold);
+  margin-bottom: var(--space-2);
+}
+
+.description {
+  font-family: var(--font-body);
+  color: var(--color-neutral-400);
+  margin-bottom: var(--space-8);
+  font-size: var(--text-lg);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  position: relative;
+}
+
+@media (min-width: 640px) {
+  .form {
+    flex-direction: row;
+  }
+}
+
+.inputWrapper {
+  flex-grow: 1;
+  position: relative;
+}
+
+.input {
+  width: 100%;
+  padding: var(--space-4) var(--space-6);
+  border-radius: var(--radius-full);
+  border: 2px solid transparent;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--surface-primary);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  transition: all var(--transition-normal);
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--color-neutral-500);
+}
+
+.input:focus {
+  border-color: var(--color-primary-500);
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.button {
+  padding: var(--space-4) var(--space-8);
+  border-radius: var(--radius-full);
+  background-color: var(--color-primary-600);
+  color: var(--surface-primary);
+  font-family: var(--font-body);
+  font-weight: var(--font-bold);
+  font-size: var(--text-base);
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.button:hover:not(:disabled) {
+  background-color: var(--color-primary-500);
+  transform: translateY(-2px);
+}
+
+.button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Response messaging hooks */
+.message {
+  margin-top: var(--space-4);
+  font-family: var(--font-body);
+  font-weight: var(--font-medium);
+  font-size: var(--text-sm);
+}
+
+.error {
+  color: var(--color-error);
+}
+
+.success {
+  color: var(--color-success);
+}

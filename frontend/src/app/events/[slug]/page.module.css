@@ -1,0 +1,141 @@
+.hero {
+  position: relative;
+  height: 50vh;
+  min-height: 400px;
+  background-color: var(--color-neutral-900);
+}
+
+.heroImage {
+  object-fit: cover;
+  opacity: 0.6;
+}
+
+.heroTitleBlock {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: var(--space-8) 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+  color: var(--surface-primary);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--text-4xl);
+  font-weight: var(--font-bold);
+  margin: 0;
+}
+
+@media(min-width: 768px) {
+  .title { font-size: var(--text-5xl); }
+}
+
+.contentWrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+  padding: var(--space-12) 0;
+}
+
+@media (min-width: 1024px) {
+  .contentWrapper {
+    grid-template-columns: 2fr 1fr;
+    gap: var(--space-16);
+  }
+}
+
+.mainContent {
+  font-family: var(--font-body);
+  color: var(--color-neutral-700);
+  line-height: var(--leading-relaxed);
+  font-size: var(--text-lg);
+}
+
+.description {
+  white-space: pre-wrap;
+}
+
+.sidebar {
+  position: sticky;
+  top: var(--space-24);
+  background-color: var(--color-neutral-50);
+  padding: var(--space-8);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-neutral-200);
+  height: fit-content;
+}
+
+.sidebarTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  margin-top: 0;
+  margin-bottom: var(--space-6);
+  color: var(--color-neutral-900);
+  border-bottom: 2px solid var(--color-primary-500);
+  padding-bottom: var(--space-2);
+  display: inline-block;
+}
+
+.detailRow {
+  display: flex;
+  margin-bottom: var(--space-4);
+  align-items: center;
+}
+
+.detailLabel {
+  font-weight: var(--font-semibold);
+  width: 100px;
+  color: var(--color-neutral-900);
+}
+
+.detailValue {
+  color: var(--color-neutral-700);
+}
+
+/* MOCK RSVP UI */
+.rsvpForm {
+  margin-top: var(--space-8);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-neutral-200);
+}
+
+.formTitle {
+  font-size: var(--text-lg);
+  font-weight: var(--font-bold);
+  margin-bottom: var(--space-4);
+}
+
+.input {
+  width: 100%;
+  padding: var(--space-3);
+  margin-bottom: var(--space-3);
+  border: 1px solid var(--color-neutral-300);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+}
+
+.btn {
+  width: 100%;
+  background-color: var(--color-primary-600);
+  color: var(--surface-primary);
+  border: none;
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+  font-weight: var(--font-bold);
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.btn:hover {
+  background-color: var(--color-primary-700);
+}
+
+.successMessage {
+  background-color: var(--color-success);
+  color: var(--surface-primary);
+  padding: var(--space-4);
+  border-radius: var(--radius-sm);
+  text-align: center;
+  font-weight: var(--font-medium);
+}

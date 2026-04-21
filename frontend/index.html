@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumina Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="glass">
+    <h1>Lumina Restaurant</h1>
+  </header>
+  <main>
+    <section id="menu" class="glass">
+      <h2>Menu</h2>
+      <div id="menu-items" class="grid"></div>
+    </section>
+    <section id="reservation" class="glass">
+      <h2>Make a Reservation</h2>
+      <form id="reservation-form">
+        <input type="text" name="customer_name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <input type="tel" name="phone" placeholder="Phone" required />
+        <input type="date" name="date" required />
+        <input type="time" name="time" required />
+        <input type="number" name="party_size" placeholder="Party Size" min="1" required />
+        <textarea name="special_requests" placeholder="Special Requests"></textarea>
+        <button type="submit">Reserve</button>
+      </form>
+      <div id="reservation-result" class="toast"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

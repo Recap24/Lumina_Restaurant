@@ -1,0 +1,10 @@
+FROM node:20-alpine
+
+WORKDIR /app
+
+# We only copy the package files to install dependencies
+COPY package.json package-lock.json ./
+
+RUN npm install
+
+# The rest of the code is mounted as a volume via docker-compose

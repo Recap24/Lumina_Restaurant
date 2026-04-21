@@ -1,0 +1,203 @@
+.wizardContainer {
+  background-color: var(--surface-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+  overflow: hidden;
+  position: relative;
+  min-height: 400px;
+}
+
+.stepHeader {
+  background-color: var(--color-neutral-50);
+  padding: var(--space-4) var(--space-8);
+  border-bottom: 1px solid var(--color-neutral-200);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stepTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: var(--font-semibold);
+  color: var(--color-neutral-900);
+  margin: 0;
+}
+
+.stepIndicator {
+  font-size: var(--text-sm);
+  color: var(--color-neutral-500);
+  font-weight: var(--font-medium);
+}
+
+.stepContent {
+  padding: var(--space-8);
+}
+
+.formGroup {
+  margin-bottom: var(--space-6);
+}
+
+.label {
+  display: block;
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--color-neutral-800);
+  margin-bottom: var(--space-2);
+}
+
+.input,
+.select,
+.textarea {
+  width: 100%;
+  padding: var(--space-3);
+  border: 1px solid var(--color-neutral-300);
+  border-radius: var(--radius-sm);
+  background-color: var(--surface-primary);
+  color: var(--color-neutral-900);
+  font-size: var(--text-base);
+  font-family: inherit;
+  box-sizing: border-box;
+  height: 48px;
+  transition: all var(--transition-fast);
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+  outline: none;
+  border-color: var(--color-primary-500);
+  box-shadow: 0 0 0 2px hsla(38, 92%, 50%, 0.2);
+}
+
+.textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.timeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.timeSlot {
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+  font-weight: var(--font-semibold);
+  text-align: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  background-color: var(--surface-primary);
+  border: 1px solid var(--color-primary-600);
+  color: var(--color-primary-600);
+}
+
+.timeSlot:hover:not(:disabled) {
+  background-color: hsla(38, 92%, 50%, 0.1);
+}
+
+.timeSlotActive {
+  background-color: var(--color-primary-600);
+  color: var(--surface-primary);
+}
+
+.timeSlotActive:hover:not(:disabled) {
+  background-color: var(--color-primary-700);
+}
+
+.timeSlotDisabled {
+  background-color: var(--color-neutral-100);
+  border-color: var(--color-neutral-200);
+  color: var(--color-neutral-400);
+  cursor: not-allowed;
+}
+
+.errorState {
+  color: var(--color-error);
+  font-size: var(--text-sm);
+  margin-top: var(--space-2);
+}
+
+.actionRow {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-4);
+  margin-top: var(--space-8);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-neutral-200);
+}
+
+.btnBack {
+  padding: var(--space-3) var(--space-6);
+  background-color: transparent;
+  color: var(--color-neutral-600);
+  border: 1px solid var(--color-neutral-300);
+  border-radius: var(--radius-sm);
+  font-weight: var(--font-medium);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.btnBack:hover {
+  background-color: var(--color-neutral-50);
+  color: var(--color-neutral-900);
+}
+
+.btnNext {
+  padding: var(--space-3) var(--space-6);
+  background-color: var(--color-primary-600);
+  color: var(--surface-primary);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-weight: var(--font-bold);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.btnNext:hover:not(:disabled) {
+  background-color: var(--color-primary-700);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.btnNext:disabled {
+  background-color: var(--color-neutral-400);
+  cursor: not-allowed;
+  transform: none;
+}
+
+.confirmationBlock {
+  text-align: center;
+  padding: var(--space-12) var(--space-8);
+}
+
+.confirmationTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  color: var(--color-success);
+  margin-bottom: var(--space-4);
+}
+
+.confirmationText {
+  color: var(--color-neutral-700);
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+}
+
+.loader {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(255, 255, 255, .3);
+  border-radius: 50%;
+  border-top-color: #fff;
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

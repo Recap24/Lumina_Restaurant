@@ -1,0 +1,136 @@
+.footer {
+  background-color: var(--surface-dark);
+  color: var(--color-neutral-300);
+  padding: var(--space-16) 0 var(--space-8);
+  margin-top: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-10);
+  margin-bottom: var(--space-16);
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+  }
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: var(--color-primary-500);
+  display: block;
+  margin-bottom: var(--space-4);
+  text-decoration: none;
+}
+
+.description {
+  max-width: 320px;
+  line-height: var(--leading-relaxed);
+  margin-bottom: var(--space-6);
+}
+
+.socialLinks {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.socialIcon {
+  color: var(--color-neutral-200);
+  transition: color var(--transition-fast);
+}
+
+.socialIcon:hover {
+  color: var(--color-primary-400);
+}
+
+.columnTitle {
+  color: var(--surface-primary);
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: var(--font-semibold);
+  margin-bottom: var(--space-6);
+}
+
+.linkList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.link {
+  color: var(--color-neutral-300);
+  transition: color var(--transition-fast);
+}
+
+.link:hover {
+  color: var(--color-primary-400);
+}
+
+.address {
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.newsletterForm {
+  display: flex;
+  margin-top: var(--space-4);
+}
+
+.newsletterInput {
+  background-color: hsla(0, 0%, 100%, 0.1);
+  border: 1px solid hsla(0, 0%, 100%, 0.2);
+  color: var(--surface-primary);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-sm) 0 0 var(--radius-sm);
+  width: 100%;
+}
+
+.newsletterInput:focus {
+  outline: none;
+  border-color: var(--color-primary-500);
+}
+
+.newsletterButton {
+  background-color: var(--color-primary-500);
+  color: var(--surface-primary);
+  border: none;
+  padding: 0 var(--space-4);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  cursor: pointer;
+  font-weight: var(--font-semibold);
+  transition: background-color var(--transition-fast);
+}
+
+.newsletterButton:hover {
+  background-color: var(--color-primary-600);
+}
+
+.bottomBar {
+  padding-top: var(--space-8);
+  border-top: 1px solid hsla(0, 0%, 100%, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  font-size: var(--text-sm);
+}
+
+@media (min-width: 768px) {
+  .bottomBar {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}

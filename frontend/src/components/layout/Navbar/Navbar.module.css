@@ -1,0 +1,105 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 50;
+  padding: var(--space-4) 0;
+  transition: background-color var(--transition-base), padding var(--transition-base), box-shadow var(--transition-base);
+  background-color: var(--surface-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.transparent {
+  background-color: transparent;
+  box-shadow: none;
+  padding: var(--space-6) 0;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: var(--color-primary-500);
+}
+
+.transparent .logo {
+  color: var(--surface-primary);
+}
+
+.navLinks {
+  display: none;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .navLinks {
+    display: flex;
+  }
+}
+
+.link {
+  font-weight: var(--font-medium);
+  font-size: var(--text-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-neutral-800);
+  transition: color var(--transition-fast);
+}
+
+.transparent .link {
+  color: var(--surface-primary);
+}
+
+.link:hover {
+  color: var(--color-primary-500);
+}
+
+.transparent .link:hover {
+  color: var(--color-primary-200);
+}
+
+.ctaButton {
+  background-color: var(--color-primary-500);
+  color: var(--surface-primary);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-sm);
+  font-weight: var(--font-semibold);
+  transition: background-color var(--transition-fast);
+}
+
+.transparent .ctaButton {
+  background-color: var(--surface-primary);
+  color: var(--color-primary-500);
+}
+
+.ctaButton:hover {
+  background-color: var(--color-primary-600);
+  color: var(--surface-primary);
+}
+
+.mobileToggle {
+  display: block;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-neutral-800);
+  padding: var(--space-1);
+}
+
+.transparent .mobileToggle {
+  color: var(--surface-primary);
+}
+
+@media (min-width: 768px) {
+  .mobileToggle {
+    display: none;
+  }
+}

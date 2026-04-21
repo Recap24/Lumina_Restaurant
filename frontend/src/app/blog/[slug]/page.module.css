@@ -1,0 +1,128 @@
+.articleContainer {
+  padding: var(--space-8) 0 var(--space-24);
+  background-color: var(--surface-primary);
+}
+
+.articleWrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.heroImageWrapper {
+  position: relative;
+  width: 100%;
+  height: 50vh;
+  min-height: 400px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  margin-bottom: var(--space-12);
+  box-shadow: var(--shadow-lg);
+}
+
+.heroImage {
+  object-fit: cover;
+}
+
+.header {
+  margin-bottom: var(--space-12);
+  text-align: left;
+}
+
+.metadata {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--color-neutral-600);
+}
+
+.category {
+  background-color: var(--color-primary-50);
+  color: var(--color-primary-700);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full);
+  font-weight: var(--font-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--text-4xl);
+  font-weight: var(--font-bold);
+  color: var(--color-neutral-900);
+  line-height: 1.2;
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .title { font-size: var(--text-5xl); }
+}
+
+/* REACT MARKDOWN STYLING PIPELINES */
+.content {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  line-height: var(--leading-loose);
+  color: var(--color-neutral-800);
+}
+
+.content h2 {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  color: var(--color-neutral-900);
+  margin-top: var(--space-12);
+  margin-bottom: var(--space-6);
+}
+
+.content h3 {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  color: var(--color-neutral-900);
+  margin-top: var(--space-8);
+  margin-bottom: var(--space-4);
+}
+
+.content p {
+  margin-bottom: var(--space-6);
+}
+
+.content strong {
+  color: var(--color-neutral-900);
+  font-weight: var(--font-bold);
+}
+
+.content blockquote {
+  border-left: 4px solid var(--color-primary-500);
+  padding-left: var(--space-6);
+  margin: var(--space-8) 0;
+  font-style: italic;
+  font-size: var(--text-xl);
+  color: var(--color-neutral-600);
+}
+
+.content ul, .content ol {
+  margin-bottom: var(--space-6);
+  padding-left: var(--space-8);
+}
+
+.content li {
+  margin-bottom: var(--space-2);
+}
+
+.backLink {
+  display: inline-block;
+  margin-top: var(--space-16);
+  font-family: var(--font-body);
+  font-weight: var(--font-bold);
+  color: var(--color-primary-600);
+  text-decoration: none;
+  transition: opacity var(--transition-fast);
+}
+
+.backLink:hover {
+  opacity: 0.8;
+}

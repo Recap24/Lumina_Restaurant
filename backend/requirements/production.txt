@@ -1,0 +1,4 @@
+-r base.txt
+# Production hardening
+django-ratelimit==4.1.0
+sentry-sdk==2.25.1

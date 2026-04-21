@@ -1,0 +1,124 @@
+.filterContainer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-bottom: var(--space-12);
+}
+
+.filterBtn {
+  background: transparent;
+  border: 1px solid var(--color-neutral-300);
+  padding: var(--space-2) var(--space-6);
+  border-radius: var(--radius-full);
+  font-family: var(--font-body);
+  font-weight: var(--font-medium);
+  color: var(--color-neutral-600);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-transform: capitalize;
+}
+
+.filterBtn:hover {
+  background-color: var(--color-neutral-50);
+  color: var(--color-neutral-900);
+}
+
+.filterBtnActive {
+  background-color: var(--color-primary-600);
+  color: var(--surface-primary);
+  border-color: var(--color-primary-600);
+  box-shadow: 0 0 15px hsla(38, 92%, 50%, 0.4);
+}
+
+.filterBtnActive:hover {
+  background-color: var(--color-primary-700);
+  box-shadow: 0 0 20px hsla(38, 92%, 50%, 0.5);
+}
+
+/* 
+  CSS MASONRY IMPLEMENTATION
+  The magic relies on columns paired with break-inside: avoid.
+*/
+.masonryGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+  width: 100%;
+}
+
+.masonryItem {
+  break-inside: avoid;
+  margin-bottom: var(--space-6);
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  cursor: pointer;
+  background-color: var(--color-neutral-100);
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  display: block;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform var(--transition-slow);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 50%);
+  opacity: 0;
+  transition: opacity var(--transition-normal);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: var(--space-6);
+}
+
+.masonryItem:hover .overlay {
+  opacity: 1;
+}
+
+.masonryItem:hover .image {
+  transform: scale(1.05);
+}
+
+.imageTitle {
+  color: var(--surface-primary);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  margin: 0 0 var(--space-1) 0;
+  transform: translateY(10px);
+  transition: transform var(--transition-normal);
+}
+
+.masonryItem:hover .imageTitle {
+  transform: translateY(0);
+}
+
+/* Responsiveness */
+@media (max-width: 1024px) {
+  .masonryGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .masonryGrid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .filterContainer {
+    gap: var(--space-2);
+  }
+  .filterBtn {
+    padding: var(--space-2) var(--space-4);
+    font-size: var(--text-sm);
+  }
+}
